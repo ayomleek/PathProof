@@ -5,7 +5,7 @@
  
 A skills passport that proves what refugees can do, shows whether they can legally work, and maps how they can be paid.
  
-**[Live demo](https://REPLACE-WITH-YOUR-LIVE-LINK)** · **[Pitch deck](https://REPLACE-WITH-YOUR-DECK-LINK)** · Built for the **ILO Mini-Hackathon: Unlocking Displaced Talent**
+**[Live demo]https://pathproof-eight.vercel.app/** · **[Pitch deck]https://canva.link/2dobqtx7otnqh9t** · Built for the **ILO Mini-Hackathon: Unlocking Displaced Talent**
  
 ![React](https://img.shields.io/badge/React-18-101E2E?logo=react&logoColor=FF515B)
 ![Vite](https://img.shields.io/badge/Vite-5-101E2E?logo=vite&logoColor=FF515B)
