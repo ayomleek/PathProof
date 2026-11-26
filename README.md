@@ -81,7 +81,7 @@ flowchart LR
  
 ```
 pathproof/
-├── public/images/            # Drop real images here
+├── public/images/            # Images
 ├── src/
 │   ├── components/           # Layout, EmployerCard, TierBadge, FlowSteps, ImagePlaceholder
 │   ├── pages/                # Landing, Assess, WorkReady, Passport, Verify, Review
