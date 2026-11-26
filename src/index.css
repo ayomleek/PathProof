@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-navy text-white font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 2px solid #FF515B; outline-offset: 2px; }
+  ::selection { background: #FF515B; color: #fff; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-600 shadow-glow; }
+  .btn-ghost { @apply btn border border-white/20 text-white hover:bg-white/10; }
+  .field { @apply w-full rounded-xl border border-white/15 bg-navy-950/60 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-brand focus:outline-none; }
+  .panel { @apply rounded-3xl border border-white/10 bg-navy-800/70 backdrop-blur; }
+  .grid-bg {
+    background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 44px 44px;
+    -webkit-mask-image: radial-gradient(ellipse at 30% 20%, black 20%, transparent 70%);
+    mask-image: radial-gradient(ellipse at 30% 20%, black 20%, transparent 70%);
+  }
+}
